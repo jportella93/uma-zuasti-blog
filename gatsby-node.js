@@ -8,6 +8,22 @@ const moment = require('moment')
 require('moment/locale/es')
 moment.locale('es')
 
+// Optional frontmatter fields for the «Una pausa para pensar» capsules.
+// They are empty until Uma adds a video, so Gatsby cannot infer them from
+// content alone; declaring them keeps the capsule queries valid.
+exports.createSchemaCustomization = ({ actions }) => {
+  const { createTypes } = actions
+  createTypes(`
+    type MarkdownRemarkFrontmatter {
+      numero: Int
+      question: String
+      duration: String
+      videoUrl: String
+      videoFile: String
+    }
+  `)
+}
+
 exports.createPages = async ({ actions, graphql }) => {
   const { createPage } = actions
   const nowIso = new Date().toISOString()
