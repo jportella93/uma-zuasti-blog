@@ -98,6 +98,7 @@ const submenuItemsMap = new Map([
   ['Danza Emoción', 'danza-emocion'],
   ['Clases y Talleres', 'clases-y-talleres'],
   ['Publicaciones', 'publicaciones'],
+  ['Una pausa para pensar', 'una-pausa-para-pensar'],
   ['Uma', 'uma']
 ])
 

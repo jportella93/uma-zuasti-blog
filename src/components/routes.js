@@ -7,6 +7,7 @@ const routes = new Map([
   ['parto-y-movimiento', '/servicios/parto-y-movimiento'],
   ['clases-y-talleres', '/clases-y-talleres'],
   ['publicaciones', '/publicaciones'],
+  ['una-pausa-para-pensar', '/una-pausa-para-pensar'],
   ['uma', '/uma']
 ]);
 

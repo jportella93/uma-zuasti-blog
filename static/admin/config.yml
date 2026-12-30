@@ -191,3 +191,84 @@ collections:
         name: expirationDate
         widget: datetime
         hint: Cuando se moverá a "clases y talleres pasados"
+
+  - name: "capsulas"
+    label: Cápsulas «Una pausa para pensar»
+    folder: src/pages/una-pausa-para-pensar
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - label: Template Key
+        name: templateKey
+        widget: hidden
+        default: capsula
+
+      - label: Número de cápsula
+        name: numero
+        widget: number
+        value_type: int
+        min: 1
+        hint: Número dentro de la serie (1, 2, 3…). La sección las muestra en este orden.
+
+      - label: Tema
+        name: title
+        widget: string
+        hint: Tema de la cápsula (ej. La complacencia)
+
+      - label: Pregunta de arranque
+        name: question
+        widget: string
+        hint: La pregunta que abre la cápsula (ej. ¿Te cuesta decir que no?)
+
+      - label: Duración
+        name: duration
+        widget: string
+        hint: Duración del vídeo (ej. 2 min 29 s)
+
+      - label: Fecha de publicación
+        name: date
+        widget: datetime
+        hint: Cuando se publicará en la web
+
+      - label: Portada
+        name: featuredImage
+        widget: image
+        allow_multiple: false
+        hint: Portada de la serie (fondo granate, micrófono, título de la serie arriba y tu nombre abajo; solo cambian el número y el tema)
+
+      - label: Enlace del vídeo
+        name: videoUrl
+        widget: string
+        required: false
+        hint: (Opcional) Enlace del vídeo en YouTube o Vimeo. Si lo rellenas, el vídeo se verá incrustado en la página de la cápsula.
+
+      - label: Archivo de vídeo
+        name: videoFile
+        widget: file
+        allow_multiple: false
+        required: false
+        hint: (Opcional) Sube aquí el archivo del vídeo si no está en YouTube ni Vimeo. Déjalo vacío si usas el enlace de arriba.
+
+      - label: Descripción
+        name: description
+        widget: text
+        required: false
+        hint: (Opcional) Resumen breve para buscadores y para compartir el enlace.
+
+      - label: Texto completo
+        name: body
+        widget: markdown
+        buttons:
+          - bold
+          - italic
+          - link
+          - heading-one
+          - heading-two
+          - heading-three
+          - heading-four
+          - heading-five
+          - heading-six
+          - quote
+          - bulleted-list
+          - numbered-list
+        hint: El texto entero de la cápsula, para quien prefiera leerlo con calma
